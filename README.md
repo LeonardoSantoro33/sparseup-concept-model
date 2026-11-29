@@ -69,6 +69,30 @@ Caveats (see the end of `RESULTS.md`): the choice of the headline k per variant 
 and the checkpoints come from validation); one seed per configuration; BEIR is limited to three datasets and SparseUp
 itself saw the training split of some BEIR datasets.
 
+## Ongoing work: interpretability of the concept space
+
+We are currently studying whether the k dimensions of `g(x)` behave as concepts that can be named. No results yet. Code and tables will be added to `src/` and
+`docs/RESULTS.md` soon.
+The analysis focuses on the e2e hybrid `hyb`, k = 2048 (λ\* = 0.80), whose score is `0.2·SparseUp(q)·SparseUp(d) + 0.8·g(q)·g(d)`.
+
+1. **Naming the concepts.** Each concept is described in natural language by an LLM.
+2. **Checking the names**. A name is useful only if it tells us where the concept is active. To test it, we
+   take new passages, not the ones used to write the name: in some of them the concept is strongly active,
+   in others it is not. An LLM sees only the name and has to guess, for each passage, whether the concept is
+   active. We then compare its guesses with the real activations: the more guesses are right, the better the
+   name describes the concept.
+3. **Explaining a ranking**. For a query, the score of a passage is split into the term part (SparseUp) and
+   the concept part, showing which concepts push a passage up, including failure cases such as passages
+   that look relevant but do not answer the query.
+4. **Steering a ranking.** We add a k × k matrix A between the two concept vectors, so that the score becomes
+   `0.2·SparseUp(q)·SparseUp(d) + 0.8·g(q)ᵀ A g(d)`. With A = I this is exactly the
+   current model. We keep A diagonal, so that each concept j gets its own weight a_j,
+   which works like a knob: a_j > 1 makes the concept count more, a_j < 1 less, a_j = 0 switches it off.
+   A full A would also let a concept of the query match a different concept of the passage, while the diagonal
+   keeps every weight readable on its own. The weights are set by hand or learned on training queries, and
+   we measure how the ranking of the relevant passages changes. We might use LLM judgments only as an
+   additional evaluation, never as the objective to optimize.
+
 ## SparseUp specifics
 
 | | SparseUp Concept Model |
