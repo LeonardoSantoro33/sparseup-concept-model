@@ -183,15 +183,15 @@ The complete sequence, with the exact commands and the winning hyper-parameters 
 
 ## References
 
-- Formal, Erbacher, Rulli, *Introducing SPARSEUP by Linkup Research*, 2026.
+- Formal et al., *SPARSEUP: Towards Better Recipes for Training Modern Learned Sparse Retrievers*, 2026.
 - Formal et al., *SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking*, 2021.
 - Sourty et al., *DenseOn with the LateOn: Fully Open Dense and Late-Interaction Models*, 2026.
 - Warner et al., *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder (ModernBERT)*, 2024.
 - Koh et al., *Concept Bottleneck Models*, ICML 2020.
 - Izacard et al., *Unsupervised Dense Information Retrieval with Contrastive Learning*, 2021.
-- Xiong et al., *Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval* (ANCE), 2021.
 - Lin et al., *How to Train Your DRAGON: Diverse Augmentation Towards Generalizable Dense Retrieval*, 2023.
 - Bruch et al., *Efficient Inverted Indexes for Approximate Retrieval over Learned Sparse Representations* (Seismic), SIGIR 2024.
+  (Used for the file format of the pre-encoded vectors; search here is exact.)
 - Bajaj et al., *MS MARCO: A Human Generated MAchine Reading COmprehension Dataset*, 2016.
 - Thakur et al., *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models*, 2021.
 
