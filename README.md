@@ -195,11 +195,15 @@ The complete sequence, with the exact commands and the winning hyper-parameters 
 - Bajaj et al., *MS MARCO: A Human Generated MAchine Reading COmprehension Dataset*, 2016.
 - Thakur et al., *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models*, 2021.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
-
-## Author
+## Author and License
 
 Leonardo Santoro, Sapienza University of Rome. Project carried out under academic supervision, using the computing
-facilities of ISTI-CNR. The code was developed with Claude (Anthropic) and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
+facilities of ISTI-CNR.
+
+The code was developed with Claude (Anthropic) and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
+
+The code in this repository is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+The license covers the code only. Pretrained models and datasets used by the scripts
+(SparseUp, MS MARCO, BEIR) are not distributed with this repository and remain subject
+to their own licenses and terms of use. Please check them before reusing models,
+checkpoints or results, especially for commercial purposes.
