@@ -197,7 +197,7 @@ The complete sequence, with the exact commands and the winning hyper-parameters 
 
 ## License
 
-MIT, see [LICENSE](LICENSE). SparseUp is released by Linkup under Apache 2.0.
+MIT, see [LICENSE](LICENSE).
 
 ## Author
 
