@@ -202,8 +202,10 @@ facilities of ISTI-CNR.
 
 The code was developed with Claude and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
 
+This work builds on [SparseUp]((https://arxiv.org/abs/2611.09680)) (Formal et al., arXiv 2026) and uses the MS MARCO, TREC DL 2019/2020 and BEIR datasets.
+
 The code in this repository is released under the MIT License. See [LICENSE](LICENSE) for the full text.
 The license covers the code only. Pretrained models and datasets used by the scripts
-(SparseUp, MS MARCO, BEIR) are not distributed with this repository and remain subject
+(SparseUp, MS MARCO, TREC DL 2019/2020, BEIR) are not distributed with this repository and remain subject
 to their own licenses and terms of use. Please check them before reusing models,
 checkpoints or results, especially for commercial purposes.
