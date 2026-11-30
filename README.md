@@ -143,6 +143,7 @@ The analysis focuses on the e2e hybrid `hyb`, k = 2048 (λ\* = 0.80), whose scor
 ├── requirements.txt                # direct dependencies
 └── requirements_env.txt            # exact versions of the environment used for the experiments
 ```
+<sub>Code developed with Claude (Anthropic).</sub>
 
 The scripts write under `$SPARSEUP_WORK_DIR` (default `/datafast/$USER/sparseup_concept`): per-query results in
 `results/`, checkpoints in `models/`, caches in `cache/`. Checkpoints, embeddings and caches are not distributed.
