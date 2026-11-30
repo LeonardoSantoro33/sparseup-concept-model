@@ -200,7 +200,7 @@ The complete sequence, with the exact commands and the winning hyper-parameters 
 Leonardo Santoro, Sapienza University of Rome. Project carried out under academic supervision, using the computing
 facilities of ISTI-CNR.
 
-The code was developed with Claude (Anthropic) and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
+The code was developed with Claude and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
 
 The code in this repository is released under the MIT License. See [LICENSE](LICENSE) for the full text.
 The license covers the code only. Pretrained models and datasets used by the scripts
