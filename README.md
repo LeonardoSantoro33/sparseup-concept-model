@@ -200,7 +200,7 @@ The complete sequence, with the exact commands and the winning hyper-parameters 
 Leonardo Santoro, Sapienza University of Rome. Project carried out under academic supervision, using the computing
 facilities of ISTI-CNR.
 
-The code was developed with Claude and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
+The code was developed with the help of Claude and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
 
 This work builds on [SparseUp](https://arxiv.org/abs/2611.09680) (Formal et al., arXiv 2026) and uses the MS MARCO, TREC DL 2019/2020 and BEIR datasets.
 
